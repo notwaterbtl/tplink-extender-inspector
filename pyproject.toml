@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tplink-extender-inspector"
+version = "0.2.0"
+description = "Read-only TP-Link RE-series extender inspector with CLI and Tkinter GUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "TP-Link Extender Inspector contributors"}]
+dependencies = [
+  "requests>=2.31.0",
+  "pycryptodome>=3.20.0",
+]
+keywords = ["tplink", "range-extender", "re315", "re300", "lan", "networking", "monitoring"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Environment :: X11 Applications",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Networking :: Monitoring",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "build>=1.2.0",
+]
+
+[project.scripts]
+tplink-inspector = "tplink_inspector.cli:main"
+tplink-inspector-gui = "tplink_inspector.gui:main"
+tplink-inspector-doctor = "tplink_inspector.doctor:main"
+
+[tool.setuptools.packages.find]
+include = ["tplink_inspector*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

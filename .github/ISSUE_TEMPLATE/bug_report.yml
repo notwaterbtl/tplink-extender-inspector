@@ -1,0 +1,59 @@
+name: Bug report
+about: Report a problem with a supported or partially supported extender
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve TP-Link Extender Inspector.
+
+        Do **not** paste passwords, raw HARs, Wi-Fi secrets, WPS PINs, session tokens, or unredacted logs.
+  - type: input
+    id: model
+    attributes:
+      label: Device model
+      placeholder: RE315
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware version
+      placeholder: v1
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version
+      placeholder: 1.1.0 Build ...
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Login
+        - CLI
+        - GUI
+        - Summary
+        - Connected devices
+        - Wi-Fi output
+        - Firmware check
+        - Packaging/dependencies
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Command or GUI action
+      description: Paste the command you ran or describe the GUI button you clicked.
+      render: shell
+  - type: textarea
+    id: redacted-output
+    attributes:
+      label: Redacted output
+      description: Paste output generated without --show-secrets only.
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

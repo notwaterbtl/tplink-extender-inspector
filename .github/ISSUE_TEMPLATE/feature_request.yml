@@ -1,0 +1,24 @@
+name: Feature request
+about: Suggest a safe read-only improvement
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project accepts safe, read-only improvements. Brute-force, scanning, reset, reboot, firmware flashing, or settings-write requests will be declined.
+  - type: textarea
+    id: feature
+    attributes:
+      label: What would you like added?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Why is this useful?
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Device model / firmware, if relevant

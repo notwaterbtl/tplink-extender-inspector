@@ -1,0 +1,6 @@
+{
+  "extenders": [
+    {"name": "Upstairs RE315", "ip": "192.168.1.121"},
+    {"name": "Office RE300", "ip": "192.168.1.80"}
+  ]
+}

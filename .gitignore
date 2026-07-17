@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Builds
+dist/
+build/
+site/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local environment/secrets
+.env
+.env.*
+*.secret
+*.secret.*
+*password*
+*token*
+*session*.json
+*secrets*.json
+
+# Router captures and local output - do not commit these
+*.log
+*.har
+*.pcap
+*.pcapng
+router-dumps/
+local-output/
+
+# Keep safe example JSON files
+!examples/*.json
